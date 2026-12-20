@@ -1,0 +1,25 @@
+/** 浏览器适配只导出编辑所需的机制，控件和业务块由宿主显式选用。 */
+export { createEditorRuntime, EditorRuntime } from './editor-runtime.ts'
+export { mountDOMEditor, type DOMEditorOptions, type DOMEditorView, type DOMTheme, type AtomView } from './mount-dom-editor.ts'
+export type { NodeViewContext, NodeViewFactory, NodeViewInstance, NodeViews } from './node-view.ts'
+export type { PluginInput } from './plugin-input.ts'
+export type {
+  BlockRenderer, BrowserEditOptions, BrowserRuntimeDiagnostic, BrowserRuntimeDynamicOptions, BrowserRuntimeOptions,
+  BrowserViewportOptions, CompositionConflict, InlineFormulaEdit, LayoutResetReason, LinkEdit, MountedBlockRenderer,
+} from './editor-runtime.ts'
+export { LayoutIndex } from './layout-index.ts'
+export type { LayoutEntry, LayoutPosition, ScrollAnchor } from './layout-index.ts'
+export type { BrowserFindOptions, LogicalSelection } from './editing.ts'
+export type { BlockFormat } from './formatting.ts'
+export type { NumberingStyle } from '../list-numbering.ts'
+export type { TableCommand } from './table-editing.ts'
+export type { EditorClipboard } from './clipboard.ts'
+export type { ClipboardTransfer } from './clipboard-controller.ts'
+export { BrowserClipboardPlugin, type ClipboardPluginOptions } from './clipboard-plugin.ts'
+export { createBrowserTextIndexWorker, type BrowserTextIndexWorkerOptions } from './text-index-worker.ts'
+export { BlockExtensionRegistry, type BlockExtension } from './block-extension.ts'
+export { createExtensionManifest, type ExtensionContract, type ExtensionManifest, type ExtensionRelease } from './extension-manifest.ts'
+export type { BrowserRuntimeAdapters, BrowserTextStyles } from './runtime-configuration.ts'
+export type { CodeFieldAdapter } from '../codec/code-settings.ts'
+export type { LinkDisplay, LinkDisplayFactory } from './format-controller.ts'
+export type { ClipboardBlockRenderer } from './clipboard-children.ts'

@@ -1,0 +1,57 @@
+:root {
+  --rp-c-brand: #214bd7;
+  --rp-c-brand-light: #4869ec;
+  --rp-c-brand-dark: #153dbd;
+  --rp-c-brand-darker: #122f99;
+  --rp-c-brand-tint: #315bea11;
+  --rp-c-text-1: #15223a;
+  --rp-c-text-2: #465775;
+  --rp-c-bg-soft: #f5f7fc;
+  --rp-c-divider-light: #dfe5f1;
+}
+html.rp-dark {
+  --rp-c-brand: #a5bdff;
+  --rp-c-brand-light: #bacbff;
+  --rp-c-brand-dark: #95acff;
+  --rp-c-brand-tint: #88a5ff1c;
+  --rp-c-text-1: #e4ecff;
+  --rp-c-text-2: #b9c5dd;
+  --rp-c-bg: #101725;
+  --rp-c-bg-soft: #192338;
+  --rp-c-bg-alt: #101725;
+  --rp-c-divider-light: #2b3951;
+}
+.rp-nav__title { letter-spacing: -.035em }
+.rp-doc h1 { letter-spacing: -.035em; font-size: clamp(2rem, 3.4vw, 2.8rem) }
+.rp-doc h1 + p { font-size: 1.12rem; color: var(--rp-c-text-2); line-height: 1.8 }
+.rp-doc :is(h2,h3) { letter-spacing: -.018em }
+.rp-doc li + li { margin-block-start: .4em }
+.rp-doc :is(th,td) { vertical-align: top }
+.rp-doc table code { overflow-wrap: anywhere }
+.drawma-license { display: flex; flex-wrap: wrap; gap: 1rem; margin-block-start: 2rem; font-size: .875rem; color: var(--rp-c-text-2) }
+.drawma-license a:hover { color: var(--rp-c-brand); text-decoration: underline }
+.rp-doc a:focus-visible, .rp-nav a:focus-visible { outline: 2px solid var(--rp-c-brand); outline-offset: 4px }
+.rp-doc h1 + p { margin-block-start: 1.4rem }
+.rp-doc h2 { margin-block-start: 2.2rem; padding-block-start: 1.3rem }
+.rp-doc pre { font-variant-ligatures: none }
+.rp-doc :is(h1,h2,h3,pre) { scroll-margin-block-start: 6rem }
+.rp-dark .drawma-home {
+  --ink: #edf2ff;
+  --dim: #b7c6e2;
+  --rule: #33425c;
+  --bg: #101725;
+  --blue: #a4beff;
+}
+.rp-dark .drawma-home .hero::before { opacity: .2 }
+.rp-dark .drawma-home :is(#demo,.secondary,#entry) { background: #192338; border-color: #374664 }
+.rp-dark .drawma-home :is(.examples,#example-controls,#editor code) { background: #212e46 }
+.rp-dark .drawma-home :is(.primary,#append button) { background: #2b51d7 }
+.rp-dark .drawma-home :is(.primary,#append button):hover { background: #173bad }
+.rp-dark .drawma-home :is(.demo-head button,#editor,#editor h1,#editor h2) { color: var(--ink) }
+.rp-dark .drawma-home :is(.postmark,#editor blockquote,#editor li::marker) { color: var(--blue) }
+.rp-dark .drawma-home .postmark img { filter: brightness(1.9) }
+.rp-dark .drawma-home .inspector { background: #0c1424 }
+.rp-dark .drawma-home :is(.examples button[aria-pressed=true],button:enabled:hover,.tools button[aria-pressed=true]) {
+  background: #344976;
+  color: white;
+}

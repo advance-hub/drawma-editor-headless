@@ -1,0 +1,75 @@
+{
+  "name": "@drawma/editor-headless",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "A headless TypeScript block editor with transactions, local history and optional DOM and React bindings.",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./core": "./src/core/index.ts",
+    "./core/validation": "./src/core/validation.ts",
+    "./session": "./src/session.ts",
+    "./history": "./src/history/index.ts",
+    "./extensions": "./src/extensions.ts",
+    "./editor": "./src/editor/index.ts",
+    "./markdown": "./src/markdown.ts",
+    "./comments": "./src/comments.ts",
+    "./clipboard": "./src/clipboard.ts",
+    "./derived": "./src/derived/index.ts",
+    "./reactive": "./src/reactive/index.ts",
+    "./browser": "./src/browser/runtime.ts",
+    "./browser/runtime": "./src/browser/runtime.ts",
+    "./browser/commands": "./src/browser/commands.ts",
+    "./react": "./src/react/index.ts"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pack:local": "node scripts/build.mjs && npm pack ./dist --ignore-scripts",
+    "verify:package": "node scripts/build.mjs && node scripts/verify-package.mjs",
+    "example": "node examples/basic.ts",
+    "example:extensions": "node examples/try-extensions.ts",
+    "example:workers": "node scripts/build.mjs && node scripts/verify-package.mjs --example",
+    "typecheck": "tsc -p tsconfig.core.json && tsc -p tsconfig.headless.json && tsc -p tsconfig.json && tsc -p site/tsconfig.json",
+    "test": "node scripts/default-schema-manifest.mjs --check && node --test __tests__/*.test.ts",
+    "docs:build": "pnpm build && rspress build",
+    "docs:dev": "pnpm build && rspress dev --host 127.0.0.1",
+    "docs:preview": "rspress preview --host 127.0.0.1 --port 4173",
+    "docs:test": "node --test site/__tests__/*.test.mjs"
+  },
+  "dependencies": {
+    "@preact/signals-core": "1.14.4",
+    "marked": "18.1.3"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@rspress/core": "2.0.23",
+    "@types/node": "24.19.2",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "esbuild": "0.28.1",
+    "flexsearch": "0.8.212",
+    "jsdom": "29.1.1",
+    "playwright": "1.64.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "typescript": "6.0.3"
+  },
+  "homepage": "https://advance-hub.github.io/drawma-editor-headless/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/advance-hub/drawma-editor-headless.git"
+  },
+  "bugs": "https://github.com/advance-hub/drawma-editor-headless/issues"
+}

@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.core.json",
+  "compilerOptions": { "types": ["node"] },
+  "include": ["src/extensions.ts", "src/editor", "src/markdown.ts", "src/comments.ts", "src/clipboard.ts"]
+}

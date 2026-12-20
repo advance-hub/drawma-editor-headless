@@ -1,0 +1,5 @@
+export { createEditor, StandardKit, HistoryPlugin } from './editor.ts'
+export type { Editor, EditorOptions, EditorPreset, EditorView, EditorCommands, HistoryPluginState } from './editor.ts'
+export { PLUGIN_API_VERSION } from './plugins.ts'
+export type { EditorPlugin, PluginRuntime, PluginContext, EditorViewContext, PluginCommand, InputRule } from './plugins.ts'
+export type { EditorExtension as DocumentExtension, ExtensionRelease } from '../extensions.ts'

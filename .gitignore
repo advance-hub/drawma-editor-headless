@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tgz
+coverage/
+.DS_Store
+.build-*/
+.rspress/
+doc_build/
