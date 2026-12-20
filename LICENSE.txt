@@ -1,0 +1,80 @@
+Drawma Editor Headless Noncommercial License 1.0
+Drawma Editor Headless 非商业许可协议 1.0
+
+Copyright (c) 2026 Drawma Editor contributors
+
+中文条款
+
+1. 范围
+本许可适用于权利人随本许可提供并有权授权的 Drawma Editor Headless
+源码、编译产物、文档、示例、模板和演示站点内容，以下合称“本作品”。
+本许可不改变第三方及另有许可的材料所适用的条款，详见
+THIRD_PARTY_NOTICES.md。本许可不限制你独立创作的文档内容，也不
+改变此前已就早期版本授予的权利。
+
+2. 非商业授权
+在遵守本许可的前提下，权利人授予你全球范围内、免费、非独占的许可，
+仅为非商业目的使用、运行、复制、修改、展示和分发本作品及其修改版。
+非商业目的包括不服务于商业利益的个人学习、教学、研究和社区贡献。
+
+3. 禁止商用。
+不得直接或间接为获取报酬、收入或商业利益而使用本作品或其任何部分，
+包括修改后、重新命名、重新打包或集成到其他项目后使用。禁止的用途
+包括销售或出租、集成到商业产品或服务、提供收费或广告支持的托管服务、
+付费开发或客户交付，以及用于企业内部业务运营或商业产品研发。
+即使最终用户免费使用，上述限制仍然适用。
+
+4. 分享与修改
+分发本作品或其实质性部分时，须随附完整的本许可、版权声明和适用的
+第三方声明。修改后分发须清楚标明改动，并保留本许可对本作品及其
+修改版的非商业限制。不得向他人授予本许可未授予的商业使用权。
+
+5. 权利保留与免责
+未明确授予的权利由各权利人保留。违反本许可时，本许可授予你的权利
+自动终止。在适用法律允许的最大范围内，本作品按现状提供，不附带
+任何保证，权利人和贡献者不对因本作品或其使用产生的损失承担责任。
+本许可不限制依法无需许可即可行使的权利。中英文不一致时以中文为准。
+
+English translation
+
+1. Scope
+This license covers the Drawma Editor Headless source code, builds,
+documentation, examples, templates and demo site content that the rights
+holders provide under this license and have authority to license (the
+"Work"). Third-party and separately licensed materials retain their own
+terms. See THIRD_PARTY_NOTICES.md. This license does not restrict document
+content you create independently or change rights previously granted for
+earlier versions.
+
+2. Noncommercial grant
+Subject to these terms, the rights holders grant you a worldwide,
+royalty-free, nonexclusive license to use, run, copy, modify, display and
+distribute the Work and modified versions solely for noncommercial
+purposes. These include personal study, teaching, research and community
+contributions that do not serve a commercial interest.
+
+3. Commercial use is prohibited.
+You may not use any part of the Work, directly or indirectly, for
+compensation, revenue or commercial advantage. This restriction applies
+even after modification, rebranding, repackaging or integration into
+another project. Prohibited uses include sale or rental, incorporation into
+commercial products or services, paid or ad-supported hosting, paid
+development or client delivery, internal business operations and commercial
+product development. These restrictions apply even when end users pay
+nothing.
+
+4. Sharing and modifications
+When distributing the Work or a substantial part of it, include this
+license in full, the copyright notices and applicable third-party notices.
+Clearly identify changes in modified distributions and preserve the
+noncommercial restriction on the Work and modified versions. You may not
+grant others commercial rights that this license does not grant you.
+
+5. Reserved rights and disclaimer
+The respective rights holders reserve all rights not expressly granted.
+Your rights under this license terminate automatically on breach. To the
+maximum extent permitted by applicable law, the Work is provided as is,
+without warranty, and the rights holders and contributors are not liable
+for losses arising from the Work or its use. This license does not limit
+rights exercisable without permission under applicable law. The Chinese
+text controls in case of conflict.
